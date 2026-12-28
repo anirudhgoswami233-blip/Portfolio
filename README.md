@@ -33,7 +33,7 @@
 | **Live Site** | [anirudhgoswami233-blip.github.io/Portfolio](https://anirudhgoswami233-blip.github.io/Portfolio) |
 | **GitHub** | [@anirudhgoswami233-blip](https://github.com/anirudhgoswami233-blip) |
 | **LinkedIn** | [Anirudh Goswami](https://www.linkedin.com/in/anirudh-goswami-b74b59342) |
-| **Email** | anirudhgoswami233@gmail.com |
+| **Email** | anirudh.goswami0309@gmail.com |
 
 </div>
 
